@@ -1,11 +1,10 @@
 import { QRReward } from '@/types/festival';
 
-
 export const rewards: QRReward[] = [
   {
     id: '1',
     name: 'Festival T-Shirt',
-    description: 'Maglietta ufficiale Spring Break Invasion 2025',
+    description: 'Maglietta ufficiale Spring Break Invasion 2026',
     pointsCost: 200,
     image: 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400',
     available: true,
@@ -35,3 +34,19 @@ export const rewards: QRReward[] = [
     available: true,
   },
   {
+    id: '5',
+    name: 'Drink Token x5',
+    description: '5 token per drink gratuiti ai bar del festival',
+    pointsCost: 100,
+    image: 'https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=400',
+    available: true,
+  },
+  {
+    id: '6',
+    name: 'Photo Package',
+    description: 'Accesso alle foto ufficiali del festival con te',
+    pointsCost: 300,
+    image: 'https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=400',
+    available: true,
+  },
+];

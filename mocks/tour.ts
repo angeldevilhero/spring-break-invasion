@@ -1,12 +1,11 @@
 import { TourDate } from '@/types/festival';
 
-
 export const tourDates: TourDate[] = [
   {
     id: '1',
     city: 'Milano',
     venue: 'Fabrique',
-    date: '2025-03-15',
+    date: '2026-03-15',
     time: '22:00',
     ticketUrl: 'https://example.com/tickets/milano',
     location: { lat: 45.4642, lng: 9.1900 },
@@ -15,7 +14,7 @@ export const tourDates: TourDate[] = [
     id: '2',
     city: 'Roma',
     venue: 'Atlantico Live',
-    date: '2025-03-18',
+    date: '2026-03-18',
     time: '21:30',
     ticketUrl: 'https://example.com/tickets/roma',
     location: { lat: 41.9028, lng: 12.4964 },
@@ -24,7 +23,7 @@ export const tourDates: TourDate[] = [
     id: '3',
     city: 'Napoli',
     venue: 'Casa della Musica',
-    date: '2025-03-22',
+    date: '2026-03-22',
     time: '22:00',
     ticketUrl: 'https://example.com/tickets/napoli',
     location: { lat: 40.8518, lng: 14.2681 },
@@ -33,5 +32,27 @@ export const tourDates: TourDate[] = [
     id: '4',
     city: 'Torino',
     venue: 'Hiroshima Mon Amour',
-    date: '2025-03-25',
+    date: '2026-03-25',
     time: '23:00',
+    ticketUrl: 'https://example.com/tickets/torino',
+    location: { lat: 45.0703, lng: 7.6869 },
+  },
+  {
+    id: '5',
+    city: 'Firenze',
+    venue: 'Viper Theatre',
+    date: '2026-04-01',
+    time: '22:00',
+    ticketUrl: 'https://example.com/tickets/firenze',
+    location: { lat: 43.7696, lng: 11.2558 },
+  },
+  {
+    id: '6',
+    city: 'Zrće Beach',
+    venue: 'Spring Break Invasion Festival',
+    date: '2026-04-24',
+    time: '18:00',
+    ticketUrl: 'https://example.com/tickets/festival',
+    location: { lat: 44.5404, lng: 15.0350 },
+  },
+];

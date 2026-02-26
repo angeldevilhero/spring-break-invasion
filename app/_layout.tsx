@@ -5,14 +5,10 @@ import React, { useEffect } from "react";
 import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { StatusBar } from "expo-status-bar";
 import { StyleSheet } from "react-native";
-import { FestivalProvider } from "@/hooks/festival-store";
-
 
 SplashScreen.preventAutoHideAsync();
 
-
 const queryClient = new QueryClient();
-
 
 function RootLayoutNav() {
   return (
@@ -27,15 +23,23 @@ function RootLayoutNav() {
   );
 }
 
-
 export default function RootLayout() {
   useEffect(() => {
     SplashScreen.hideAsync();
   }, []);
 
-
   return (
     <QueryClientProvider client={queryClient}>
-      <FestivalProvider>
-        <GestureHandlerRootView style={styles.container}>
-          <RootLayoutNav />
+      <GestureHandlerRootView style={styles.container}>
+        <RootLayoutNav />
+      </GestureHandlerRootView>
+    </QueryClientProvider>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: "#0B0B0B",
+  },
+});

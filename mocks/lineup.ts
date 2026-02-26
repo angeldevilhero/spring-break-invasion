@@ -1,13 +1,11 @@
 import { Artist, Stage } from '@/types/festival';
 
-
 export const stages: Stage[] = [
   { id: 'main', name: 'Main Stage', color: '#FD34B1', location: { x: 50, y: 30 } },
   { id: 'beach', name: 'Beach Stage', color: '#CE1995', location: { x: 80, y: 60 } },
   { id: 'underground', name: 'Underground', color: '#D3AF59', location: { x: 20, y: 70 } },
   { id: 'chill', name: 'Chill Zone', color: '#8E81A6', location: { x: 60, y: 80 } },
 ];
-
 
 export const lineup: Artist[] = [
   // Day 1
@@ -36,3 +34,86 @@ export const lineup: Artist[] = [
     bio: 'Belgian techno DJ and producer, known for her powerful and energetic sets.',
   },
   {
+    id: '3',
+    name: 'Fisher',
+    genre: 'Tech House',
+    stage: 'beach',
+    day: 1,
+    startTime: '21:00',
+    endTime: '23:00',
+    image: 'https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=400',
+    bio: 'Australian DJ and producer known for high-energy tech house sets.',
+  },
+  {
+    id: '4',
+    name: 'Charlotte de Witte',
+    genre: 'Techno',
+    stage: 'underground',
+    day: 1,
+    startTime: '00:00',
+    endTime: '02:00',
+    image: 'https://images.unsplash.com/photo-1598387993441-a364f854cfbd?w=400',
+    bio: 'Belgian techno artist known for her hypnotic, peak-time sets.',
+  },
+  // Day 2
+  {
+    id: '5',
+    name: 'Martin Garrix',
+    genre: 'EDM',
+    stage: 'main',
+    day: 2,
+    startTime: '22:30',
+    endTime: '00:30',
+    image: 'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=400',
+    bio: 'Dutch DJ and producer, one of the youngest DJs to reach #1 on DJ Mag.',
+    spotifyUrl: 'https://open.spotify.com/artist/60d24wfXkVzDSfLS6hyCjZ',
+    instagramUrl: 'https://instagram.com/martingarrix',
+  },
+  {
+    id: '6',
+    name: 'Carl Cox',
+    genre: 'Techno',
+    stage: 'underground',
+    day: 2,
+    startTime: '23:00',
+    endTime: '01:30',
+    image: 'https://images.unsplash.com/photo-1571266752444-d0be0a9f6944?w=400',
+    bio: 'British DJ and producer, a pioneer of techno and electronic music.',
+  },
+  {
+    id: '7',
+    name: 'Nina Kraviz',
+    genre: 'Techno',
+    stage: 'beach',
+    day: 2,
+    startTime: '21:00',
+    endTime: '23:00',
+    image: 'https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=400',
+    bio: 'Russian DJ and producer known for her unique blend of techno and house.',
+  },
+  // Day 3
+  {
+    id: '8',
+    name: 'Tiësto',
+    genre: 'EDM',
+    stage: 'main',
+    day: 3,
+    startTime: '23:30',
+    endTime: '01:30',
+    image: 'https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=400',
+    bio: 'Dutch DJ and record producer, considered one of the greatest DJs of all time.',
+    spotifyUrl: 'https://open.spotify.com/artist/2o5jDhtHVPhrJdv3cEQ99Z',
+    instagramUrl: 'https://instagram.com/tiesto',
+  },
+  {
+    id: '9',
+    name: 'Peggy Gou',
+    genre: 'House',
+    stage: 'beach',
+    day: 3,
+    startTime: '22:00',
+    endTime: '00:00',
+    image: 'https://images.unsplash.com/photo-1563784462041-5f97ac9523dd?w=400',
+    bio: 'Korean DJ and producer based in Berlin, known for blending house and techno.',
+  },
+];
